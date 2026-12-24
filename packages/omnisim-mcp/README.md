@@ -1,5 +1,7 @@
 # omnisim-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-omnilink-tech-omnisim-da8425ea/badge.svg)](https://www.tensorblock.co/mcp/servers/github-omnilink-tech-omnisim-da8425ea)
+
 <!-- mcp-name: io.github.omnilink-tech/omnisim -->
 
 **A robotics workshop for your agent, from any MCP client.** A [Model Context Protocol](https://modelcontextprotocol.io)
